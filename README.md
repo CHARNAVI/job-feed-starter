@@ -23,11 +23,13 @@ A Python-based job feed application that cleans and filters
 ## Installation
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/CHARNAVI/job-feed-starter.git
 cd job-feed-starter
 
 python3 -m venv venv
 source venv/bin/activate
+
+pip install fastapi uvicorn pytest
 
 pip install -r requirements.txt
 ```
