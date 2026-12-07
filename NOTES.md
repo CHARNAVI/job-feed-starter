@@ -10,4 +10,4 @@
 7. Tested the original tests and added additional search tests.
 8. Removed unnecessary URL-based duplicate identification; tracking parameters do not define job identity.
 9. Kept the original dataset and employer-provided tests unchanged.
-10. Deployment status: [Update after attempting deployment].
+10. Deployment status: https://job-feed-starter-tctr.onrender.com
