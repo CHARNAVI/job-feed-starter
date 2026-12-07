@@ -29,8 +29,6 @@ cd job-feed-starter
 python3 -m venv venv
 source venv/bin/activate
 
-pip install fastapi uvicorn pytest
-
 pip install -r requirements.txt
 ```
 
